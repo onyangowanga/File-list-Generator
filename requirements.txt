@@ -1,0 +1,7 @@
+# Required packages for File List Generator
+
+# For Excel file generation (optional - CSV works without this)
+openpyxl>=3.0.0
+
+# Note: tkinter comes pre-installed with Python
+# If you only need CSV output, you don't need to install any packages
